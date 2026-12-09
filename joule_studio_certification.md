@@ -99,4 +99,82 @@
   Regra 2 - perto do prazo(positivo) e longe(negativo)
   Regra 3 - Tarefa atrasada e sem tarefas dependentes
   Falha - Problema no requisito, investigar
-  
+
+
+PARTE 2
+
+1 - O que autonomo significa na visão da SAP?
+
+  R - Proativo e ciente do contexto
+      Pessoa no circuito onde importa
+      Sempre dentro de limites, com governança e auditoria
+      Um espectro: conversasional, semi e totalmente autonomo
+
+
+2 - Por que a extensão não deve lançar nem aprovar sozinha?
+
+  R - Passaria por cima da validação e da autorização da SAP
+      Auditora confusa: foi a pessoa ou a IA?
+      Lançamento é irreversível; sugerir, mas não mudar nada
+      Estorno já é um documento novo
+
+
+3 - O que acontece quando a SAP atualiza o agente base?
+
+  R - A extensão depende da interface e do comportamento base
+      Compativel: segue funcionando, mas confira
+      Mudança que quebra: extensão pode parar
+      Regressão completa, todos os cenarios
+      Decida: mantter, daptar ou aposentar
+
+
+4 - Quem é o dono dos guardrails?
+
+  R - SAP: é dona do framework, runtime e comportamento padrão
+      Quem desenvolve: implementa na extensão
+      Dono do processo: define os guardrails
+
+
+5 - O que é o SAP AI Agent Hub?
+
+  R - Catalogo e gestão central de todos os agentes
+      Problema: fragmentação, duplicidade e pouca visibilidade
+      Governança, acesso e ciclo de vida em um lugar
+
+
+6 - O que são A2A e MCP?
+
+  R - A2A: agentes conversando com agentes
+      MCP: agentes ligados a dados e ferramentas
+      Agentes especializados, ao invés de um agente monotitico
+      Sem dependencia de fornecedor, governança mais complexa
+
+
+7 - Com 12 agentes, como manter a governança?
+
+  R - Agent Hub como camada unica de governança
+      Catalogo, acesso, monitoramento e ciclo de vida
+
+8 - Em compras: o que é autonomo e o que é conversasional?
+
+  R - Autonomo: conciliar fatura e pedido, aprovar abaixo do limite
+      Conversacional: escolher fornecedor, negociar alto valor
+      Caracteristicas: repetivivo e de baixo risco (autonomo). Julgamento e regulação (conversacional)
+
+
+9 - Funcionou no teste e falha em produção. E agora?
+
+  R - Comparar as entradas de teste e de produção.
+      Dados reais, conexões MCP, versão do modelo
+      Traces de execução e diferenças de ambiente
+      Isolar, reproduzir, corrigir e monitorar
+
+
+10 - Agente proprio x agente da SAP estendido: como muda na governança?
+
+  R - ?
+
+
+11 - AI deve apoiar a decisão humana em processos regulados. Isso conflita com agentes autonomos?
+
+  R - 
